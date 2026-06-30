@@ -1,0 +1,11 @@
+@view-transition{
+    navigation: auto;
+}
+
+::view-transition-group(contenido-principal){
+    animation-duration: 1s;
+}
+
+section{
+    view-transition-name: contenido-principal;
+}
